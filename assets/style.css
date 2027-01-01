@@ -43,7 +43,7 @@ button{font:inherit;cursor:pointer}
 .hero .actions{margin:28px 0}
 .hero p.where{font-size:.95rem}
 .gable{margin:0;padding:10px;background:linear-gradient(160deg,#f0d58a,#9a7113);clip-path:polygon(0 18%,50% 0,100% 18%,100% 100%,0 100%);max-width:500px;width:100%;justify-self:center}
-.gable img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 60%;clip-path:polygon(0 17.6%,50% 0,100% 17.6%,100% 100%,0 100%)}
+.gable img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;clip-path:polygon(0 17.6%,50% 0,100% 17.6%,100% 100%,0 100%)}
 .wrap{max-width:1240px;margin:auto;padding:clamp(48px,7vw,96px) 20px}
 .services{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--line)}
 .services li{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
